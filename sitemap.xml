@@ -6,14 +6,24 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.drsaeedpsychiatryclinic.com/conditions/depression-treatment-peshawar.html</loc>
+    <loc>https://www.drsaeedpsychiatryclinic.com/about-dr-muhammad-saeed-khan.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/locations/dir-timergara-psychiatrist.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/conditions/depression-treatment-peshawar.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.drsaeedpsychiatryclinic.com/conditions/anxiety-treatment-peshawar.html</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.drsaeedpsychiatryclinic.com/conditions/panic-attack-treatment-peshawar.html</loc>
@@ -139,5 +149,60 @@
     <loc>https://www.drsaeedpsychiatryclinic.com/conditions/followup-longterm-psychiatric-care-peshawar.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/articles/understanding-anxiety-when-worry-becomes-medical-concern.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/articles/depression-is-treatable-evidence-based-care.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/articles/why-you-cant-sleep-psychiatric-perspective-insomnia.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/articles/ocd-explained-beyond-being-tidy.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/articles/bipolar-disorder-understanding-highs-and-lows.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/articles/what-is-cbt-why-widely-recommended.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/articles/adhd-in-adults-often-missed-rarely-outgrown.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/articles/panic-attacks-whats-happening-body-and-mind.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/guides/signs-you-need-to-see-a-psychiatrist.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/guides/when-to-see-a-psychiatrist.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.drsaeedpsychiatryclinic.com/guides/psychiatrist-vs-psychologist-difference.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
