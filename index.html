@@ -1100,29 +1100,6 @@
 </div>
 
 <!-- ============ ARTICLE MODALS (open in-page, no WhatsApp redirect) ============ -->
-<!-- ============ PROMO POPUP (shows once, after 15s) ============ -->
-<div class="popup-overlay" id="popupOverlay" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
-  <div class="popup-card">
-    <button class="popup-close" id="popupClose" aria-label="Close">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-    </button>
-    <div class="popup-icon">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.55-2.28A1 1 0 0121 8.62v6.76a1 1 0 01-1.45.9L15 14M4 7h9a2 2 0 012 2v6a2 2 0 01-2 2H4a2 2 0 01-2-2V9a2 2 0 012-2z"/></svg>
-    </div>
-    <h3 id="popupTitle">Online Consultations Available</h3>
-    <p class="popup-offer">50% OFF Your First Online Booking</p>
-    <p class="popup-sub">Speak with Dr. Muhammad Saeed Khan from anywhere - confidential, evidence-based psychiatric care by video.</p>
-    <div class="popup-actions">
-      <a href="#appointment" class="btn btn-primary btn-block" id="popupBookBtn">Book Now</a>
-      <a href="https://wa.me/923137728648?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20the%20online%20consultation%20offer." target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
-        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Z"/></svg>
-        WhatsApp
-      </a>
-    </div>
-    <p class="popup-fine">Offer applies to new online-consultation bookings. Terms may apply - confirm with the clinic.</p>
-  </div>
-</div>
-
 <!-- ============ ANALYTICS PLACEHOLDERS ============ -->
 <!--
   Google Analytics (GA4) - replace G-XXXXXXXXXX:
@@ -1132,7 +1109,7 @@
   Meta Pixel - replace YOUR_PIXEL_ID:
   <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','YOUR_PIXEL_ID');fbq('track','PageView');</script>
 
-  Google Ads conversion - fire inside the form submit handler and popup "Book Now" click:
+  Google Ads conversion - fire inside the form submit handler:
   gtag('event','conversion',{'send_to':'AW-XXXXXXXXX/XXXXXXXXXXXXXXXXXXXX'});
 -->
 
@@ -1341,29 +1318,6 @@
   });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeAllArticles(); });
 
-  // Promo popup - appears once after 15s, closable, best-effort "once per session"
-  var popupOverlay = document.getElementById('popupOverlay');
-  var popupClose = document.getElementById('popupClose');
-  var popupShownKey = 'skClinicPromoShown';
-  var alreadyShown = false;
-  try { alreadyShown = sessionStorage.getItem(popupShownKey) === '1'; } catch (err) { /* storage unavailable in this context - falls back to in-memory only */ }
-
-  function closePopup(){
-    popupOverlay.classList.remove('open');
-  }
-  function markShown(){
-    try { sessionStorage.setItem(popupShownKey, '1'); } catch (err) { /* ignore */ }
-  }
-  if (!alreadyShown) {
-    setTimeout(function(){
-      popupOverlay.classList.add('open');
-      markShown();
-    }, 15000);
-  }
-  popupClose.addEventListener('click', closePopup);
-  popupOverlay.addEventListener('click', function(e){ if (e.target === popupOverlay) closePopup(); });
-  document.getElementById('popupBookBtn').addEventListener('click', closePopup);
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closePopup(); });
 })();
 </script>
 </body>

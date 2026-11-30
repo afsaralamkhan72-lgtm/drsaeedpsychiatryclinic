@@ -488,30 +488,6 @@ input,textarea,select{font-family:inherit;font-size:1rem;color:var(--text);}
 .crisis-text p{font-size:0.85rem;color:#7C4A0A;line-height:1.6;}
 .crisis-text a{color:#92400E;font-weight:700;text-decoration:underline;}
 
-/* Popup */
-.popup-overlay{
-  position:fixed;inset:0;background:rgba(14,20,32,0.55);z-index:100;
-  display:none;align-items:center;justify-content:center;padding:20px;
-}
-.popup-overlay.open{display:flex;}
-.popup-card{
-  background:#fff;border-radius:var(--radius-lg);max-width:420px;width:100%;
-  padding:32px 28px;position:relative;box-shadow:var(--shadow-lg);text-align:center;
-}
-.popup-close{
-  position:absolute;top:14px;right:14px;width:32px;height:32px;border-radius:50%;
-  display:flex;align-items:center;justify-content:center;color:var(--text-muted);
-}
-.popup-close:hover{background:var(--bg-soft);}
-.popup-close svg{width:16px;height:16px;}
-.popup-icon{width:52px;height:52px;border-radius:50%;background:var(--teal-tint);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;}
-.popup-icon svg{width:24px;height:24px;color:var(--teal-dark);}
-.popup-card h3{font-size:1.15rem;margin-bottom:8px;}
-.popup-offer{font-size:1.35rem;font-weight:800;color:var(--teal-dark);margin-bottom:6px;}
-.popup-card p.popup-sub{font-size:0.85rem;color:var(--text-muted);margin-bottom:22px;}
-.popup-actions{display:flex;flex-direction:column;gap:10px;}
-.popup-fine{font-size:0.72rem;color:var(--text-faint);margin-top:14px;}
-
 /* Page loader (initial load + click feedback) */
 .page-loader{
   position:fixed;inset:0;z-index:9999;background:#fff;
@@ -556,7 +532,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 
 /* Print-friendly styles */
 @media print{
-  .site-header, .float-actions, .sticky-mobile-bar, .page-loader, .popup-overlay,
+  .site-header, .float-actions, .sticky-mobile-bar, .page-loader,
   .article-overlay, .crisis-banner, .map-tabs, .demo-banner, .skip-link,
   #headerBookBtn, .hero-secondary-actions, .service-actions, .btn { display:none !important; }
   body{padding-bottom:0 !important;}
